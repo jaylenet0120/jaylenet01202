@@ -1,0 +1,85 @@
+body{
+font-family: Arial;
+margin:0;
+background:#ffe4ec;
+color:#333;
+}
+
+.navbar {
+background-color: #ffb6c1;
+padding: 15px 40px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.navbar a {
+color: white;
+margin-left: 20px;
+text-decoration: none;
+font-size: 18px;
+font-weight: bold;
+padding: 8px 14px;
+border-radius: 20px;
+transition: all 0.3s ease;
+}
+
+.navbar a:hover {
+background-color: #ffc0cb;
+color: #b3005f;
+transform: translateY(-2px);
+}
+
+.button{
+display:inline-block;
+margin-top:15px;
+padding:10px 20px;
+background:#ff8fab;
+color:white;
+text-decoration:none;
+border-radius:20px;
+font-weight:bold;
+}
+
+.logo {
+height: 40px;
+border-radius: 50%;
+}
+
+.container {
+padding: 40px;
+text-align: center;
+}
+
+.profile {
+width: 200px;
+border-radius: 50%;
+margin-top: 20px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#ffb6c1;
+color:white;
+margin-top:40px;
+}
+
+
+.hero{
+text-align:center;
+padding:60px;
+background:white;
+margin:40px;
+border-radius:20px;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+h1 {
+color: #2c3e50;
+}
+
+p {
+font-size: 18px;
+}
